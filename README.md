@@ -101,9 +101,9 @@ stateDiagram-v2
 
 ### Extensão
 - Acesso as informações sobre a relação e integração do campus com a sociedade.
-- Informações presentes: 
--- Diretoria de Extensão.
--- Departamento de Relações Empresariais e Comunitárias.
+- Informações presentes:
+    - Diretoria de Extensão.
+    - Departamento de Relações Empresariais e Comunitárias.
 -- Coordenadoria de Estágios e Empregos.
 -- Coordenadoria de Projetos de Extensão e Cultura.
 -- Editais.
