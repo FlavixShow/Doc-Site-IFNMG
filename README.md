@@ -12,7 +12,7 @@ Este documento especifica os requisitos funcionais, o comportamento esperado e o
 
 -   O menu lateral esquerdo permitirá navegar.
 
-```Mermaid
+```mermaid
 flowchart TD
     Home[Página Inicial - Campus Januária]
     
@@ -47,7 +47,7 @@ flowchart TD
 -   Pesquisa termos em setores do site com notícias.
 
 
-```Mermaid
+```mermaid
 flowchart LR
     subgraph Entrada [1. Interface do Usuário]
         A([Digita termo na busca]) --> B[Envia pesquisa]
@@ -78,7 +78,7 @@ flowchart LR
 
 -   Informações como carga horária, corpo docente e projeto pedagógico do curso.
 
-```Mermaid
+```mermaid
 stateDiagram-v2
     [*] --> PaginaInicial
     PaginaInicial --> MenuLateral
