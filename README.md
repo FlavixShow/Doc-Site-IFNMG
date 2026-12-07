@@ -104,9 +104,9 @@ stateDiagram-v2
 - Informações presentes:
     - Diretoria de Extensão.
     - Departamento de Relações Empresariais e Comunitárias.
--- Coordenadoria de Estágios e Empregos.
--- Coordenadoria de Projetos de Extensão e Cultura.
--- Editais.
--- PIBED.
--- Regulamentos e Legislação.
--- Visitas Técnicas.
+    - Coordenadoria de Estágios e Empregos.
+    - Coordenadoria de Projetos de Extensão e Cultura.
+    - Editais.
+    - PIBED.
+    - Regulamentos e Legislação.
+    - Visitas Técnicas.
