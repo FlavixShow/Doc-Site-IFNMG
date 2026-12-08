@@ -23,7 +23,7 @@ flowchart TD
 
     Menu --> Ensino[Ensino / Cursos]
     Menu --> Extensao[Extensão]
-    Menu --> Solicitacao [Solicitação e Requerimentos]
+    Menu --> Solicitacao[Solicitação e Requerimentos]
     
     Ensino --> Sup[Cursos Superiores]
     Sup --> Boxes[Listagem em Boxes]
