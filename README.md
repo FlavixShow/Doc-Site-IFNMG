@@ -20,6 +20,7 @@ flowchart TD
     Home --> Noticias[Últimas Notícias]
     Home --> Menu[Menu Lateral Esquerdo]
     Home --> Busca[Barra de Pesquisa Global]
+    Home --> Lower[Seção de Transparência Rápida]
 
     Menu --> Ensino[Ensino / Cursos]
     Menu --> Extensao[Extensão]
@@ -39,6 +40,9 @@ flowchart TD
     Solicitacao --> Orientacao[Orientação Sobre o Cajuí]
     Solicitacao --> Links[Links de Formulários Relevantes]
     Solicitacao --> Email[Emails de Contato]
+
+    Lower --> Externo1[Documentos Externos]
+    Lower --> Externo2[Sites governamentais de interesse]
 ```
 
 ### Motor de Pesquisa
