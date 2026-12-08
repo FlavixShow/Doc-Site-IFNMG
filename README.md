@@ -23,6 +23,7 @@ flowchart TD
 
     Menu --> Ensino[Ensino / Cursos]
     Menu --> Extensao[Extensão]
+    Menu --> Solicitacao [Solicitação e Requerimentos]
     
     Ensino --> Sup[Cursos Superiores]
     Sup --> Boxes[Listagem em Boxes]
@@ -34,6 +35,10 @@ flowchart TD
 
     Extensao --> Proj[Projetos e Programas]
     Extensao --> EditaisExt[Editais e Estágios]
+
+    Solicitacao --> Orientacao[Orientação Sobre o Cajuí]
+    Solicitacao --> Links[Links de Formulários Relevantes]
+    Solicitacao --> Email[Emails de Contato]
 ```
 
 ### Motor de Pesquisa
